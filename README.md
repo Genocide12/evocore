@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="EvoCore — project cover" width="100%"></p>
+
+# EvoCore
+
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/Genocide12/evocore/releases) · [Issues](https://github.com/Genocide12/evocore/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Исследовательский проект эволюции программного кода с генетическим алгоритмом и интерактивной панелью. Экспериментальный статус; не использовать в продакшене без независимой проверки.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Research project exploring code evolution with a genetic algorithm and interactive dashboard. Experimental; independently verify before production use.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
