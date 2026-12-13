@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Исследовательский проект эволюции программного кода с генетическим алгоритмом и интерактивной панелью. Экспериментальный статус; не использовать в продакшене без независимой проверки.
+
+**EN.** Research project exploring code evolution with a genetic algorithm and interactive dashboard. Experimental; independently verify before production use.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/evocore)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 <div align="center">
 
 # 🧬 Эво
